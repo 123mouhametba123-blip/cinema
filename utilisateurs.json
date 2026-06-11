@@ -1,0 +1,22 @@
+{
+  "utilisateurs": [
+    {
+      "nom": "Ba",
+      "prenom": "Mouhamadou",
+      "email": "mouhamed@gmail.com",
+      "motdepasse": "123456"
+    },
+    {
+      "nom": "Diallo",
+      "prenom": "Amadou",
+      "email": "amadou@gmail.com",
+      "motdepasse": "password"
+    },
+    {
+      "nom": "Ndiaye",
+      "prenom": "Fatou",
+      "email": "fatou@gmail.com",
+      "motdepasse": "fatou123"
+    }
+  ]
+}
